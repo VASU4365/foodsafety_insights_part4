@@ -1,0 +1,13 @@
+est_id,name,borough,cuisine,group_outlets
+E001,Sunrise Cafe,North,Cafe,1
+E002,Green Bowl,North,Restaurant,2
+E003,Riverton Bakery,East,Bakery,1
+E004,Spice Corner,East,Restaurant,1
+E005,Quick Bites,South,Food Truck,1
+E006,Lakeview Diner,South,Restaurant,3
+E007,Daily Bread,West,Bakery,2
+E008,Fresh Fork,West,Cafe,1
+E009,Urban Tacos,Central,Restaurant,4
+E010,Sweet Spot,Central,Bakery,1
+E011,Noodle House,North,Restaurant,1
+E012,Mobile Meals,South,Food Truck,1

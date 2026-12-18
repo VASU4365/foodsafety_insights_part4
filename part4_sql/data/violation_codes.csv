@@ -1,0 +1,7 @@
+violation_code,description,category,is_critical,points
+V01,Food temperature control,Temperature,1,5
+V02,Handwashing facilities,Hygiene,1,4
+V03,Pest evidence,Pest,1,6
+V04,Food storage,Storage,0,3
+V05,Cleaning schedule,Cleaning,0,2
+V06,Minor documentation issue,Other,0,1

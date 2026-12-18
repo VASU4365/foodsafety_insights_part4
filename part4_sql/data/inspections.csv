@@ -1,0 +1,27 @@
+inspection_id,est_id,inspection_date,inspection_type,action,score,grade
+I001,E001,2025-01-12,Initial,16,B,No action
+I002,E001,2025-02-10,Reinspection,8,A,Pass
+I003,E001,2025-09-15,Initial,11,A,Pass
+I004,E002,2025-01-18,Initial,31,C,Closed by DOH
+I005,E002,2025-02-20,Reinspection,12,A,Reopened
+I006,E002,2025-08-11,Initial,29,C,No action
+I007,E003,2025-03-03,Initial,7,A,Pass
+I008,E003,2025-07-21,Initial,15,B,No action
+I009,E004,2025-04-14,Initial,34,C,Closed by DOH
+I010,E004,2025-05-16,Reinspection,10,A,Reopened
+I011,E005,2025-06-01,Initial,22,B,No action
+I012,E005,2025-07-09,Reinspection,9,A,Pass
+I013,E006,2025-02-02,Initial,18,B,No action
+I014,E006,2025-10-19,Initial,30,C,No action
+I015,E007,2025-03-17,Initial,12,A,Pass
+I016,E007,2025-08-24,Initial,13,A,Pass
+I017,E008,2025-01-25,Initial,28,C,No action
+I018,E008,2025-02-26,Reinspection,11,A,Pass
+I019,E009,2025-05-05,Initial,32,C,Closed by DOH
+I020,E009,2025-06-08,Reinspection,14,B,Reopened
+I021,E009,2025-11-11,Initial,17,B,No action
+I022,E010,2025-04-02,Initial,6,A,Pass
+I023,E010,2025-09-29,Initial,9,A,Pass
+I024,E011,2025-01-09,Initial,27,B,No action
+I025,E011,2025-03-10,Initial,30,C,No action
+I026,E012,2025-07-04,Initial,19,B,No action
